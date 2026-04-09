@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Ward Connect - Gorakhpur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Smart Ward Connect</h1>
+  <p>Har Ward Smart, Har Complaint Fast</p>
+</header>
+
+<section class="hero">
+  <button onclick="showForm()">🚨 Report Issue</button>
+  <button onclick="showTrack()">🔍 Track Complaint</button>
+</section>
+
+<!-- Complaint Form -->
+<section id="complaintForm" class="hidden">
+  <h2>Register Complaint</h2>
+
+  <input type="text" id="name" placeholder="Your Name (optional)">
+  <input type="text" id="mobile" placeholder="Mobile Number">
+
+  <select id="ward">
+    <option>Select Ward</option>
+    <option>Ward 1</option>
+    <option>Ward 2</option>
+  </select>
+
+  <select id="issue">
+    <option>Select Issue</option>
+    <option>Garbage</option>
+    <option>Water</option>
+    <option>Road</option>
+    <option>Street Light</option>
+  </select>
+
+  <textarea id="desc" placeholder="Describe Issue"></textarea>
+
+  <button onclick="submitComplaint()">Submit</button>
+</section>
+
+<!-- Tracking -->
+<section id="trackSection" class="hidden">
+  <h2>Track Complaint</h2>
+  <input type="text" id="trackId" placeholder="Enter Mobile Number">
+  <button onclick="trackComplaint()">Track</button>
+
+  <p id="status"></p>
+</section>
+
+<!-- Ward Ranking -->
+<section>
+  <h2>🏆 Ward Ranking</h2>
+  <ul>
+    <li>🥇 Ward 1 - Fastest</li>
+    <li>🥈 Ward 2</li>
+    <li>🥉 Ward 3</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Powered by OXOO Foundation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
